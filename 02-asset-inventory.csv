@@ -1,0 +1,13 @@
+ID,Asset,Type,PHI / Data Handled,Users,Location / Owner
+A01,EHR / practice management (cloud),Application,"Full patient charts, demographics, insurance","Vendor + Front desk, Providers",Cloud vendor (BAA)
+A02,Front-desk workstations (x3),Endpoint,PHI cached in browser and local files,Front desk,On-site
+A03,Provider treatment-room tablets (x4),Endpoint,"Charting, SOAP notes",Providers,On-site
+A04,Office file server / shared drive,Server,"Scanned insurance cards, intake forms, billing exports",All staff,On-site closet
+A05,Business email (hosted),Application,"Appointment details, occasional PHI",All staff,Cloud vendor
+A06,Billing and claims clearinghouse,Third party,"Claims, diagnosis and procedure codes",Billing staff,Vendor (BAA required)
+A07,Patient reminder and marketing CRM,Third party,"Names, phone numbers, appointment times",Office Manager,Vendor (BAA required)
+A08,Paper charts and sign-in sheets,Paper,"Names, visit times, forms",All staff,"Front desk, cabinets"
+A09,"Router, switch, Wi-Fi",Network,PHI in transit,IT Lead,On-site
+A10,Backup (external drive plus cloud),Storage,Copy of file server,IT Lead,On-site and cloud
+A11,Staff personal phones,Endpoint,Patient texts and call logs,All staff,Personal
+A12,Card payment terminal,Endpoint,Payment data (PCI scope),Front desk,On-site

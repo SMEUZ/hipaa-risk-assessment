@@ -1,0 +1,26 @@
+ID,Risk,Category,HIPAA Citation,NIST CSF 2.0 Function,Likelihood (1-5),Impact (1-5),Score,Level,Mitigation,Owner,Status
+R01,Shared front-desk workstation logins,Workforce credentials,164.312(a)(2)(i); 164.312(d),PR.AA,4,5,20,High,Unique user IDs for every staff member; auto-lock at 5 min,Office Manager,Open
+R02,No MFA on EHR and email,Authentication,164.312(d),PR.AA,4,5,20,High,"Enable MFA on EHR, email, and billing portals",IT Lead,Open
+R03,Phishing leading to credential theft,Workforce,164.308(a)(5)(ii)(B),PR.AT,5,4,20,High,Quarterly phishing simulation and annual training,Privacy Officer,Open
+R11,Backups untested or stored in the same location,Contingency,"164.308(a)(7)(ii)(A,D)",RC.RP,4,5,20,High,3-2-1 backups; quarterly restore test,IT Lead,Open
+R21,No formal risk analysis on file,Governance,164.308(a)(1)(ii)(A),ID.RA,5,4,20,High,Annual risk analysis and documented risk management plan,Privacy Officer,Open
+R09,Patient data emailed unencrypted,Transmission,164.312(e)(1),PR.DS,4,4,16,High,Secure email or portal for PHI; DLP warning rules,IT Lead,Open
+R12,No documented incident response or breach procedure,Incident,164.308(a)(6); 164.404,RS.MA,4,4,16,High,Adopt IR policy; 60-day breach notification workflow,Privacy Officer,Open
+R14,Staff access beyond job role (minimum necessary),Access,164.308(a)(4); 164.502(b),PR.AA,4,4,16,High,Role-based access in EHR; annual access recertification,Privacy Officer,Open
+R16,Unpatched Windows and third-party software,Vulnerability,164.308(a)(1)(ii)(B),ID.RA,4,4,16,High,Monthly patch cycle; unsupported OS retirement,IT Lead,Open
+R04,Unencrypted laptops and tablets,Devices,164.312(a)(2)(iv); 164.310(d)(1),PR.DS,3,5,15,High,Full-disk encryption (BitLocker/FileVault); MDM enrollment,IT Lead,Open
+R08,No signed BAA with a billing vendor,Third party,164.308(b)(1); 164.502(e),GV.SC,3,5,15,High,Inventory vendors; execute BAAs before further PHI sharing,Privacy Officer,Open
+R10,Ransomware on the file server or PC,Malware,164.308(a)(5)(ii)(B); 164.308(a)(7),DE.CM,3,5,15,High,EDR on all endpoints; patching; offline backups,IT Lead,Open
+R13,Former employee accounts left active,Access,164.308(a)(3)(ii)(C),PR.AA,3,5,15,High,Offboarding checklist; monthly account review,Office Manager,Open
+R15,Audit logs not enabled or reviewed,Audit,164.312(b); 164.308(a)(1)(ii)(D),DE.CM,5,3,15,High,Enable EHR and OS audit logs; weekly review of exceptions,IT Lead,Open
+R05,Lost or stolen device holding PHI,Devices,164.310(d)(2)(iii),PR.DS,3,4,12,Medium,"Remote wipe, device inventory, loss-reporting procedure",IT Lead,Open
+R06,Patient screens visible from waiting room,Physical,164.310(c),PR.AA,4,3,12,Medium,Privacy screens; reposition monitors,Office Manager,Open
+R07,Paper sign-in sheets and charts left unattended,Physical,164.310(a)(1); 164.530(c),PR.AA,4,3,12,Medium,Clean-desk rule; locked cabinets; sign-in without reason for visit,Office Manager,Open
+R17,Default or weak router and Wi-Fi settings,Network,164.312(e)(1); 164.308(a)(1)(ii)(B),PR.IR,3,4,12,Medium,Change defaults; WPA3/WPA2-Enterprise; separate guest Wi-Fi,IT Lead,Open
+R18,Staff personal phones used to text patients,Mobile,164.312(e)(1); 164.310(d),PR.DS,4,3,12,Medium,Approved secure messaging; BYOD policy,Privacy Officer,Open
+R20,Improper disposal of paper and old drives,Media,"164.310(d)(2)(i,ii)",PR.DS,3,4,12,Medium,Cross-cut shredding; certified drive destruction,Office Manager,Open
+R25,EHR vendor outage with no downtime procedure,Contingency,164.308(a)(7)(ii)(C),RC.RP,3,4,12,Medium,Paper downtime forms; vendor SLA review,Office Manager,Open
+R19,No annual HIPAA training records,Training,164.308(a)(5),PR.AT,3,3,9,Medium,Annual training with sign-off retained 6 years,Privacy Officer,Open
+R22,Single point of failure for IT knowledge,Contingency,164.308(a)(7),RC.RP,3,3,9,Medium,Document systems; written emergency-mode operations plan,IT Lead,Open
+R23,Unlocked server or network closet,Physical,164.310(a)(2)(ii),PR.AA,2,4,8,Medium,Lock closet; access log; environmental controls,Office Manager,Open
+R24,Over-sharing in patient-facing social media,Privacy,164.502; 164.508,GV.PO,2,4,8,Medium,Social media policy; written authorization before posting,Privacy Officer,Open

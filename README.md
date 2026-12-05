@@ -1,0 +1,22 @@
+# HIPAA Security Risk Assessment: Small Outpatient Clinic
+
+A hands-on GRC project: a complete Security Rule risk analysis for a fictional 9-person clinic, built from real front-office healthcare workflows (EHR, insurance verification, billing, patient intake).
+
+## Deliverables
+| File | Purpose |
+|---|---|
+| `01-scenario.md` | Scope and methodology |
+| `02-asset-inventory.csv` | ePHI assets and data flows |
+| `03-risk-register.csv` | 25 scored risks mapped to HIPAA and NIST CSF 2.0, with owners and mitigations |
+| `04-policies.md` | Access control, incident response, device/media, workforce training |
+| `05-remediation-roadmap.md` | 30/90/180-day plan |
+| `06-executive-summary.md` | 1-page readout for leadership |
+
+## Frameworks
+HIPAA Security Rule (45 CFR 164.308/.310/.312) | NIST SP 800-66 Rev. 2 | NIST CSF 2.0
+
+## Results
+25 risks: 14 High, 11 Medium. Most High risks close in 30 days through configuration and policy.
+
+## Author
+Smejkal Garcon | linkedin.com/in/smejkal-garcon
